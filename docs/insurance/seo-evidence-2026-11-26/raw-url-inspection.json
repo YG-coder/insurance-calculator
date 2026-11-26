@@ -1,0 +1,33 @@
+{
+  "checkedBy": "Claude via user's Chrome, read-only",
+  "property": "https://xn--989a00a773aktdxo7a.kr/",
+  "timezone": "Asia/Seoul",
+  "notClicked": ["실제 URL 테스트", "색인 생성 요청"],
+  "inspections": [
+    {"input": "https://보험계산기.kr/2nd-3rd-generation-health-insurance-calculator", "times": ["2026-11-26 20:17:40", "2026-11-26 20:20:14"], "headline": "URL이 Google에 등록되어 있지 않음", "pageIndexing": "페이지 색인이 생성되지 않음: Google에는 아직 알려지지 않은 URL입니다.", "sitemaps": "감지된 참조 사이트맵이 없습니다.", "referringPage": "감지된 페이지 없음", "lastCrawl": "해당사항 없음", "agent": "해당사항 없음", "userCanonical": "해당사항 없음", "googleCanonical": "해당사항 없음"},
+    {"input": "https://xn--989a00a773aktdxo7a.kr/2nd-3rd-generation-health-insurance-calculator", "times": ["2026-11-26 20:18:13", "2026-11-26 20:20:24"], "shownAs": "https://보험계산기.kr/2nd-3rd-generation-health-insurance-calculator", "headline": "URL이 Google에 등록되어 있지 않음", "pageIndexing": "페이지 색인이 생성되지 않음: Google에는 아직 알려지지 않은 URL입니다.", "sitemaps": "감지된 참조 사이트맵이 없습니다.", "referringPage": "감지된 페이지 없음", "lastCrawl": "해당사항 없음", "agent": "해당사항 없음", "userCanonical": "해당사항 없음", "googleCanonical": "해당사항 없음"},
+    {"input": "https://보험계산기.kr/coverage-gap-calculator", "times": ["2026-11-26 20:18:33"], "headline": "URL이 Google에 등록되어 있지 않음", "pageIndexing": "페이지 색인이 생성되지 않음: 발견됨 - 현재 색인이 생성되지 않음", "sitemaps": "https://보험계산기.kr/sitemap.xml", "referringPage": "감지된 페이지 없음", "lastCrawl": "해당사항 없음", "agent": "해당사항 없음", "userCanonical": "해당사항 없음"},
+    {"input": "https://보험계산기.kr/health-insurance-calculator", "times": ["2026-11-26 20:19:21"], "headline": "URL이 Google에 등록되어 있음", "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "https://보험계산기.kr/sitemap.xml", "referringPage": "감지된 페이지 없음", "lastCrawl": "2026. 10. 30. 오후 3:27:19", "agent": "Googlebot 스마트폰", "crawlAllowed": "예", "pageFetch": "성공", "indexingAllowed": "예", "userCanonical": "https://xn--989a00a773aktdxo7a.kr/health-insurance-calculator", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/cancel-vs-keep-calculator", "times": ["2026-11-26 20:18:54", "2026-11-26 20:19:12"], "headline": "URL이 Google에 등록되어 있음", "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "일시적인 처리 오류", "referringPage": "감지된 페이지 없음", "lastCrawl": "2026. 8. 11. 오전 9:31:02", "agent": "Googlebot 스마트폰", "crawlAllowed": "예", "pageFetch": "성공", "indexingAllowed": "예", "userCanonical": "https://xn--989a00a773aktdxo7a.kr/cancel-vs-keep-calculator", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/future-premium-calculator", "times": ["2026-11-26 20:19:29"], "headline": "URL이 Google에 등록되어 있음", "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "https://보험계산기.kr/sitemap.xml", "referringPage": "감지된 페이지 없음", "lastCrawl": "2026. 8. 11. 오전 9:01:09", "agent": "Googlebot 스마트폰", "crawlAllowed": "예", "pageFetch": "성공", "indexingAllowed": "예", "userCanonical": "https://xn--989a00a773aktdxo7a.kr/future-premium-calculator", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/family-living-calculator", "times": ["2026-11-26 20:19:38"], "headline": "URL이 Google에 등록되어 있음", "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "일시적인 처리 오류", "referringPage": "감지된 페이지 없음", "lastCrawl": "2026. 11. 21. 오후 10:17:03", "agent": "Googlebot 스마트폰", "crawlAllowed": "예", "pageFetch": "성공", "indexingAllowed": "예", "userCanonical": "https://xn--989a00a773aktdxo7a.kr/family-living-calculator", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/", "separateObservation": true, "times": ["2026-11-26 20:19:46"], "headline": "URL이 Google에 등록되어 있음", "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "감지된 참조 사이트맵이 없습니다.", "referringPage": "감지된 페이지 없음", "lastCrawl": "2026. 11. 21. 오후 6:19:35", "agent": "Googlebot 스마트폰", "userCanonical": "https://xn--989a00a773aktdxo7a.kr/", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/guide/silson-copayment", "separateObservation": true, "times": ["2026-11-26 20:20:32"], "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "https://보험계산기.kr/sitemap.xml", "lastCrawl": "2026. 11. 18. 오후 5:26:17", "agent": "Googlebot 스마트폰", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/guide/silson-generations", "separateObservation": true, "times": ["2026-11-26 20:20:40"], "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "https://보험계산기.kr/sitemap.xml", "lastCrawl": "2026. 11. 21. 오후 6:06:59", "agent": "Googlebot 스마트폰", "googleCanonical": "검사된 URL"},
+    {"input": "https://보험계산기.kr/5th-generation-health-insurance-calculator", "separateObservation": true, "times": ["2026-11-26 20:20:49"], "pageIndexing": "페이지 색인이 생성됨", "sitemaps": "일시적인 처리 오류", "lastCrawl": "2026. 11. 15. 오후 11:05:14", "agent": "Googlebot 스마트폰", "googleCanonical": "검사된 URL"}
+  ],
+  "reports": {
+    "sitemaps": {"time": "2026-11-26 20:21:07", "sitemap": "/sitemap.xml", "submitted": "2026. 10. 15.", "lastRead": "2026. 11. 17.", "status": "성공", "discoveredPages": 37},
+    "pageIndexing": {"time": "2026-11-26 20:21:16", "lastUpdated": "26. 11. 16.", "indexed": 35, "notIndexed": 2, "reasons": [{"reason": "발견됨 - 현재 색인이 생성되지 않음", "pages": 2}]},
+    "performance28d": {"time": "2026-11-26 20:21:26", "range": "2026-10-28 ~ 2026-11-24", "clicks": 0, "impressions": 3, "ctr": "0%", "avgPosition": 7.3}
+  },
+  "liveSite": {"time": "2026-11-26 20:21:40", "sitemapUrlCount": 37, "pages": [
+    {"path": "/2nd-3rd-generation-health-insurance-calculator", "sitemapLastmod": "2026-11-18", "http": 200, "robots": "index, follow", "canonical": "self"},
+    {"path": "/coverage-gap-calculator", "sitemapLastmod": "2026-10-29", "http": 200, "robots": "index, follow", "canonical": "self"},
+    {"path": "/health-insurance-calculator", "sitemapLastmod": "2026-11-18", "http": 200, "robots": "index, follow", "canonical": "self"},
+    {"path": "/cancel-vs-keep-calculator", "sitemapLastmod": "2026-10-29", "http": 200, "robots": "index, follow", "canonical": "self"},
+    {"path": "/future-premium-calculator", "sitemapLastmod": "2026-10-29", "http": 200, "robots": "index, follow", "canonical": "self"},
+    {"path": "/family-living-calculator", "sitemapLastmod": "2026-10-29", "http": 200, "robots": "index, follow", "canonical": "self"},
+    {"path": "/5th-generation-health-insurance-calculator", "sitemapLastmod": "2026-11-18", "http": 200, "robots": "index, follow"}
+  ], "note": "가이드 2편과 홈의 운영 확인 결과는 출력이 잘려 기록하지 못했다."}
+}

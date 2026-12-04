@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CALCULATORS } from "@/lib/site";
+import { CALCULATORS, SITE } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container-base py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-white font-bold text-lg mb-3">보험계산기</h3>
+            <h3 className="text-white font-bold text-lg mb-3">{SITE.name}</h3>
             <p className="text-sm leading-relaxed">
               해지환급금·사망보장·보장 공백부터 실손보험 자기부담금까지, 보험 의사결정에 필요한 숫자를
               입력한 값으로 직접 계산하는 참고용 보험 계산기 사이트입니다.
@@ -56,7 +56,7 @@ export default function Footer() {
             <strong className="text-slate-200">참고용</strong>이며, 실제 보험료 및
             보험금은 보험사·상품·약관에 따라 달라질 수 있습니다. 2026년 기준.
           </p>
-          <p className="mt-2">© 2026 보험계산기. All rights reserved.</p>
+          <p className="mt-2">© 2026 {SITE.name}. All rights reserved.</p>
         </div>
       </div>
     </footer>

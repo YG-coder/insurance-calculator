@@ -8,11 +8,11 @@ import { publishedGuides } from "@/lib/guides";
 import { HOME_GROUPS, REVIEW_STEPS, PROTECTION_STEPS } from "@/lib/home";
 import { REGULATORY_RULES } from "@/lib/insurance/engine/regulatoryRules";
 
-const HOME_TITLE = "보험계산기 | 실손 병원비·해지환급금·가족 보장 무료 계산";
+const HOME_TITLE = "보험계산기.kr | 실손 병원비·해지환급금·가족 보장 무료 계산";
 const HOME_DESCRIPTION = "실손보험 세대별 병원비 자기부담금, 해지환급금과 앞으로 낼 보험료, 가족에게 필요한 사망보장까지. 회원가입 없이 입력한 값으로 바로 계산하는 무료 보험 계산기입니다.";
 
 export const metadata: Metadata = {
-  // absolute: 레이아웃의 title.template("%s | 보험계산기")이 붙지 않게 명시한다.
+  // absolute: 레이아웃의 title.template("%s | 보험계산기.kr")이 붙지 않게 명시한다.
   title: { absolute: HOME_TITLE },
   description: HOME_DESCRIPTION,
   alternates: { canonical: SITE.url },
@@ -66,7 +66,7 @@ export default function HomePage() {
               병원비·보험료·가족 보장,{" "}<br />필요한 금액을 확인하세요
             </h1>
             <p className="mt-5 max-w-xl text-base leading-7 text-slate-600">
-              보험계산기는 실손보험 자기부담금, 해지환급금과 앞으로 낼 보험료, 가족에게 필요한
+              보험계산기.kr은 실손보험 자기부담금, 해지환급금과 앞으로 낼 보험료, 가족에게 필요한
               사망보장을 직접 입력한 값으로 계산하는 무료 참고용 계산 도구입니다. 2·3세대부터
               5세대까지 실손 계산기를 포함한 {CALCULATORS.length}개 계산기를 상황별로 나눠 두었고,
               계산 결과는 실제 지급 보험금을 확정하지 않습니다.
@@ -174,7 +174,7 @@ export default function HomePage() {
           })}
         </div>
         <div className="mt-10 border-t border-slate-200 pt-8"><h2 className="mb-5 text-xl font-bold">계산 전에 자주 묻는 질문</h2><FAQ items={faqs} /></div>
-        <p className="mt-6 text-xs leading-6 text-slate-500">보험계산기는 특정 보험 가입·해지를 권유하거나 보험금 지급을 확정하지 않습니다. <Link href="/disclaimer" className={`underline underline-offset-4 ${focus}`}>계산 결과의 범위와 한계</Link>를 확인해 주세요.</p>
+        <p className="mt-6 text-xs leading-6 text-slate-500">보험계산기.kr은 특정 보험 가입·해지를 권유하거나 보험금 지급을 확정하지 않습니다. <Link href="/disclaimer" className={`underline underline-offset-4 ${focus}`}>계산 결과의 범위와 한계</Link>를 확인해 주세요.</p>
       </section>
     </>
   );

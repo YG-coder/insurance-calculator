@@ -6,12 +6,12 @@ const URL = `${SITE.url}/terms`;
 
 export const metadata: Metadata = {
   title: "이용약관",
-  description: "보험계산기 사이트의 이용약관입니다.",
+  description: "보험계산기.kr 사이트의 이용약관입니다.",
   alternates: { canonical: URL },
   // 공유 주소(og:url)는 루트 레이아웃의 홈 주소를 상속하므로 페이지마다 명시한다.
   ...socialMetadata({
     title: "이용약관",
-    description: "보험계산기 사이트의 이용약관입니다.",
+    description: "보험계산기.kr 사이트의 이용약관입니다.",
     url: URL,
   }),
 };
@@ -23,7 +23,7 @@ export default function TermsPage() {
       <div className="prose-seo">
         <h2>제1조 (목적)</h2>
         <p>
-          본 약관은 보험계산기(이하 “사이트”)가 제공하는 보험 관련 계산 도구 및 정보 콘텐츠
+          본 약관은 보험계산기.kr(이하 “사이트”)가 제공하는 보험 관련 계산 도구 및 정보 콘텐츠
           서비스(이하 “서비스”)의 이용 조건과 절차에 관한 사항을 규정함을 목적으로 합니다.
         </p>
 

@@ -11,12 +11,12 @@ const PAGE_URL = `${SITE.url}/disclaimer`;
 export const metadata: Metadata = {
   title: "면책사항",
   description:
-    "보험계산기 사이트의 계산 결과는 이용자가 입력한 값을 기준으로 한 참고용 정보입니다. 실제 보험료·보험금과의 차이, 정보 활용 범위, 면책 범위, 책임의 한계를 안내합니다.",
+    "보험계산기.kr 사이트의 계산 결과는 이용자가 입력한 값을 기준으로 한 참고용 정보입니다. 실제 보험료·보험금과의 차이, 정보 활용 범위, 면책 범위, 책임의 한계를 안내합니다.",
   alternates: { canonical: PAGE_URL },
   ...socialMetadata({
-    title: "면책사항 | 보험계산기",
+    title: "면책사항 | 보험계산기.kr",
     description:
-      "보험계산기 사이트의 계산 결과 활용 범위와 책임의 한계를 안내합니다.",
+      "보험계산기.kr 사이트의 계산 결과 활용 범위와 책임의 한계를 안내합니다.",
     url: PAGE_URL,
   }),
   robots: {
@@ -39,7 +39,7 @@ export default function DisclaimerPage() {
     },
     {
       q: "특정 보험 상품을 추천받을 수 있나요?",
-      a: "보험계산기는 특정 보험사의 상품을 추천하거나 가입을 권유하지 않습니다.",
+      a: "보험계산기.kr은 특정 보험사의 상품을 추천하거나 가입을 권유하지 않습니다.",
     },
     {
       q: "계산 결과를 다른 곳에 사용해도 되나요?",
@@ -72,7 +72,7 @@ export default function DisclaimerPage() {
     name: "면책사항",
     url: PAGE_URL,
     description:
-      "보험계산기 사이트의 계산 결과 활용 범위, 정보의 한계, 책임의 범위에 대한 안내입니다.",
+      "보험계산기.kr 사이트의 계산 결과 활용 범위, 정보의 한계, 책임의 범위에 대한 안내입니다.",
     isPartOf: {
       "@type": "WebSite",
       name: SITE.name,
@@ -116,7 +116,7 @@ export default function DisclaimerPage() {
       <section className="prose-seo">
         <h2>1. 정보 제공 목적</h2>
         <p>
-          보험계산기는 일반 소비자가{" "}
+          보험계산기.kr은 일반 소비자가{" "}
           <strong>보험을 유지할지 해지할지, 보장이 얼마나 부족한지 등 보험 의사결정에 필요한 숫자</strong>를
           직접 계산해 볼 수 있도록 만든 무료 참고용 도구입니다. 실손보험 자기부담금, 해지환급금,
           사망보장 필요액, 보장 공백 등 대부분의 계산은 이용자가 입력한 값을 산수로 계산하며, 사이트가

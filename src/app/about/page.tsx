@@ -8,12 +8,12 @@ const DISPLAY_DOMAIN = SITE.displayUrl.replace(/^https:\/\//, "");
 export const metadata: Metadata = {
   title: "사이트 소개",
   description:
-      "보험계산기는 해지환급금·사망보장·보장 공백부터 실손보험 자기부담금까지, 보험 의사결정에 필요한 숫자를 입력한 값으로 계산하는 참고용 사이트입니다. 운영 목적과 정보의 한계를 안내합니다.",
+      "보험계산기.kr은 해지환급금·사망보장·보장 공백부터 실손보험 자기부담금까지, 보험 의사결정에 필요한 숫자를 입력한 값으로 계산하는 참고용 사이트입니다. 운영 목적과 정보의 한계를 안내합니다.",
   alternates: { canonical: URL },
   // 공유 주소(og:url)는 루트 레이아웃의 홈 주소를 상속하므로 페이지마다 명시한다.
   ...socialMetadata({
     title: "사이트 소개",
-    description: "보험계산기의 운영 목적과 제공하는 계산기, 정보의 한계를 안내합니다.",
+    description: "보험계산기.kr의 운영 목적과 제공하는 계산기, 정보의 한계를 안내합니다.",
     url: URL,
   }),
 };
@@ -26,14 +26,14 @@ export default function AboutPage() {
             사이트 소개
           </h1>
           <p className="mt-3 text-slate-600 leading-relaxed">
-            보험계산기는 복잡한 보험 계산을 누구나 쉽게 할 수 있도록 만든 참고용 무료 계산기
+            보험계산기.kr은 복잡한 보험 계산을 누구나 쉽게 할 수 있도록 만든 참고용 무료 계산기
             사이트입니다.
           </p>
         </header>
 
         <section className="prose-seo">
           <h2>운영 주체</h2>
-          <p>보험계산기는 인컴랩이 운영합니다.</p>
+          <p>보험계산기.kr은 인컴랩이 운영합니다.</p>
 
           <h2>사이트 운영 목적</h2>
           <p>
@@ -77,7 +77,7 @@ export default function AboutPage() {
 
           <h2>개인정보</h2>
           <p>
-            보험계산기는 <strong>이름, 연락처, 주민등록번호 등 개인정보를 일절 수집하지 않습니다.</strong>{" "}
+            보험계산기.kr은 <strong>이름, 연락처, 주민등록번호 등 개인정보를 일절 수집하지 않습니다.</strong>{" "}
             모든 입력값은 사용자의 브라우저 안에서만 계산에 사용되며 서버로 전송되지 않습니다. 자세한
             내용은{" "}
             <a href="/privacy" className="text-brand-600 underline">

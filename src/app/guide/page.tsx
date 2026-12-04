@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PAGE_URL },
   ...socialMetadata({
     type: "website",
-    title: "보험 가이드 | 보험계산기",
+    title: "보험 가이드 | 보험계산기.kr",
     description:
       "실손·보험료·자동차보험에 대한 실용 가이드를 한곳에 모았습니다.",
     url: PAGE_URL,

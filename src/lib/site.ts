@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "보험계산기",
+  name: "보험계산기.kr",
   url: "https://xn--989a00a773aktdxo7a.kr",
   displayUrl: "https://보험계산기.kr",
   description:

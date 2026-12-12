@@ -315,11 +315,13 @@ console.log("\n[커밋 D] 문서");
   check("'전 조항 무변경' 같은 확대 단정이 없다",
     !/전 조항[^.\n]{0,20}(무변경|동일)/.test(DOCS) && !/모든 조항이 (같다|동일)/.test(DOCS));
   // 진입점·문서 수
+  // 기준 목록은 문서를 추가·삭제하는 커밋에서 함께 갱신한다. claude-review-2026-11-18.md는
+  // b74e1b1에서 audit-status.md의 링크와 함께 추가된 검토 기록이다(색인 문서가 아니다).
   const docs = readdirSync("docs/insurance").filter((f) => f.endsWith(".md")).sort();
-  check("docs/insurance 문서가 4개 그대로",
-    docs.length === 4, docs.join(","));
+  check("docs/insurance 문서가 5개 그대로",
+    docs.length === 5, docs.join(","));
   check("문서 목록이 기준과 같다",
-    docs.join(",") === "audit-status.md,insurance-gen123-engine-design.md,multi-claim-design.md,stack-upgrade-log.md",
+    docs.join(",") === "audit-status.md,claude-review-2026-11-18.md,insurance-gen123-engine-design.md,multi-claim-design.md,stack-upgrade-log.md",
     docs.join(","));
   check("README에 실측 테스트 건수가 없다", !/테스트\s*\d{2,}\s*건/.test(README));
   check("README에 실측 커버리지 퍼센트가 없다", !/(lines|statements|branches|functions)[^\n]{0,20}\d{2}\.\d+%/.test(README));

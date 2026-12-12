@@ -556,8 +556,9 @@ check("H-4: 결과 안내가 1년치 견적 전제 표시", carCalc.includes("1�
   check("audit-status: 쪽수 1쪽 이동 사실 기록", auditStatus.includes("1쪽씩"));
 
   // 진입점은 루트 README 하나. docs/ 안에 색인 문서를 새로 만들지 않는다.
+  // 기준 5개 = 기존 4개 + claude-review-2026-11-18.md(b74e1b1에서 추가된 검토 기록).
   const docsFiles = readdirSync("docs/insurance").filter((f) => f.endsWith(".md")).sort();
-  check(`docs/insurance 문서가 늘지 않음 (${docsFiles.length}개)`, docsFiles.length === 4, docsFiles.join(", "));
+  check(`docs/insurance 문서가 늘지 않음 (${docsFiles.length}개)`, docsFiles.length === 5, docsFiles.join(", "));
   check("docs/insurance에 중복 색인 문서 없음",
     !docsFiles.some((f) => /^(index|readme|목차|hold)/i.test(f)), docsFiles.join(", "));
 }

@@ -37,6 +37,10 @@ const SELECTIVE_II_SOURCE_REVIEW = {
   sha: "eeca2f282441edb9cde67a5bbdee3e840300bd66",
   reason: "공통 약관 파일의 추가 출처는 2·3세대 선택형Ⅱ에만 표시된다. 5세대 페이지에는 적용되지 않는다.",
 };
+const SITE_NAME_KR_ONLY = {
+  sha: "55b2c4ac6a23aeec00308d066a997716d5928826",
+  reason: "사이트 이름 표기를 '보험계산기'에서 '보험계산기.kr'로 바꾸고 조사만 맞췄다. 안내·정책·계산 설명은 변경하지 않았다.",
+};
 
 const calculatorWatch = [
   "src/lib/insurance/common/**",
@@ -79,29 +83,32 @@ export const CONTENT_DATES: Record<string, ContentDate> = {
   "/": {
     updated: "2026-10-29",
     watch: ["src/app/page.tsx"],
+    ignore: [SITE_NAME_KR_ONLY],
   },
   "/about": {
     updated: "2026-11-11",
     watch: ["src/app/about/page.tsx"],
-    ignore: [SOCIAL_URL_ONLY, DISPLAY_ORIGIN_ONLY],
+    ignore: [SOCIAL_URL_ONLY, DISPLAY_ORIGIN_ONLY, SITE_NAME_KR_ONLY],
   },
   "/privacy": {
     updated: "2026-10-02",
     watch: ["src/app/privacy/page.tsx"],
-    ignore: [SOCIAL_URL_ONLY],
+    ignore: [SOCIAL_URL_ONLY, SITE_NAME_KR_ONLY],
   },
   "/terms": {
     updated: "2026-04-28",
     watch: ["src/app/terms/page.tsx"],
-    ignore: [SOCIAL_URL_ONLY],
+    ignore: [SOCIAL_URL_ONLY, SITE_NAME_KR_ONLY],
   },
   "/disclaimer": {
     updated: "2026-10-29",
     watch: ["src/app/disclaimer/page.tsx"],
+    ignore: [SITE_NAME_KR_ONLY],
   },
   "/guide": {
     updated: "2026-10-29",
     watch: ["src/app/guide/page.tsx"],
+    ignore: [SITE_NAME_KR_ONLY],
   },
   ...Object.fromEntries(["insurance-cancellation", "protection-planning", "silson-guide"].map((slug) => [
     "/" + slug,

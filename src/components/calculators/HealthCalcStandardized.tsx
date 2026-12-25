@@ -325,7 +325,7 @@ export default function HealthCalcStandardized({ showPolicyGuide = false }: { sh
             </button>
           </div>
           <p className="mt-2 text-xs text-slate-500">
-            3세대의 도수치료 등·비급여 주사·비급여 MRI는 별도 특약이며 기본형 계산에서 제외됩니다.
+            3세대의 비급여 도수치료 등·비급여 주사·비급여 MRI는 별도 특약이며 기본형 계산에서 제외됩니다. 건강보험 관리급여로 받은 도수치료는 급여에 해당합니다. 선택형 할인특약에 가입한 계약은 보장 제외 항목과 자기부담률이 달라 이 계산에 반영되지 않습니다.
           </p>
         </div>
 

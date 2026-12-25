@@ -101,7 +101,7 @@ export const CONTENT_DATES: Record<string, ContentDate> = {
     ignore: [SOCIAL_URL_ONLY, SITE_NAME_KR_ONLY],
   },
   "/disclaimer": {
-    updated: "2026-10-29",
+    updated: "2026-12-25",
     watch: ["src/app/disclaimer/page.tsx"],
     ignore: [SITE_NAME_KR_ONLY],
   },
@@ -124,18 +124,18 @@ export const CONTENT_DATES: Record<string, ContentDate> = {
       "src/components/calculators/HealthCalc.tsx",
       "src/components/BasicBenefitFields.tsx",
       "src/components/calculators/HealthCalcMulti2021.tsx",
-    ], "2026-11-18"),
+    ], "2026-12-25"),
     ignore: [STANDARDIZED_ENGINE_HOLD_ONLY, SELECTIVE_II_OTHER_GENERATIONS],
   },
   "/2nd-3rd-generation-health-insurance-calculator": silson("/2nd-3rd-generation-health-insurance-calculator", [
     "src/components/calculators/HealthCalcStandardized.tsx",
-  ], "2026-11-18"),
+  ], "2026-12-25"),
   "/5th-generation-health-insurance-calculator": {
     ...silson("/5th-generation-health-insurance-calculator", [
       "src/components/calculators/HealthCalc5th.tsx",
       "src/components/BasicBenefitFields.tsx",
       "src/components/calculators/HealthCalcMulti2026.tsx",
-    ], "2026-11-18"),
+    ], "2026-12-25"),
     ignore: [STANDARDIZED_ENGINE_HOLD_ONLY, SELECTIVE_II_OTHER_GENERATIONS, SELECTIVE_II_SOURCE_REVIEW],
   },
   "/surrender-value-calculator": calculator("/surrender-value-calculator",

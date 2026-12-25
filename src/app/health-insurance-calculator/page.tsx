@@ -41,7 +41,7 @@ export default function HealthPage() {
     },
     {
       q: "비급여 항목 중 자주 청구되는 것은?",
-      a: "도수치료, MRI/CT 일부, 비급여 주사제, 비급여 검사 등이 대표적입니다. 4세대 실손에서는 보험료 갱신 전 1년간 비급여 보험금 수령액에 따라 비급여 보험료가 할인·유지·할증됩니다. 산정특례 대상 질환 등 일부 의료비는 등급 산정에서 제외될 수 있습니다.",
+      a: "체외충격파치료, 비급여 MRI, 비급여 주사제, 비급여 검사 등이 대표적입니다. 도수치료는 2026년 7월 1일부터 건강보험 관리급여가 적용되며, 관리급여로 받은 본인부담금은 실손보험에서 비급여가 아닌 급여로 보상합니다. 4세대 실손에서는 보험료 갱신 전 1년간 비급여 보험금 수령액에 따라 비급여 보험료가 할인·유지·할증됩니다. 산정특례 대상 질환 등 일부 의료비는 등급 산정에서 제외될 수 있습니다.",
     },
   ];
 
@@ -49,7 +49,7 @@ export default function HealthPage() {
     <article className="container-base py-10">
       <header className="mb-8">
         <span className="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold mb-3">
-          참고용 · 2026년 기준
+          참고용 · 4세대 약관 기준
         </span>
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900">
           4세대 실손보험 자기부담금 계산기
@@ -79,7 +79,7 @@ export default function HealthPage() {
           href="/5th-generation-health-insurance-calculator"
           className="flex items-center justify-between gap-3 rounded-xl border-2 border-brand-200 bg-brand-50 px-5 py-4 font-semibold text-brand-800 transition hover:border-brand-300 hover:shadow-md"
         >
-          <span>2026년 5세대 실손보험에 가입하셨나요? 5세대 실손보험 기준으로 계산하기</span>
+          <span>5세대 실손보험(2026년 5월 출시)에 가입하셨나요? 5세대 실손보험 기준으로 계산하기</span>
           <span aria-hidden>→</span>
         </Link>
       </div>
@@ -153,7 +153,7 @@ export default function HealthPage() {
           다만 통원 진료에는 회당 최소공제액이 추가로 적용되어, 소액 치료의 경우 정률보다 최소공제액이
           본인부담금이 되는 경우가 많습니다. 급여 통원의 최소공제액은 방문한 의료기관 종류에 따라
           병·의원급은 1만 원, 상급종합병원·종합병원은 2만 원으로 나뉩니다. 또한 비급여 항목의 경우
-          일부 특약(도수치료, 비급여 주사 등)은 별도의 한도와 횟수 제한이 적용됩니다.
+          일부 특약(체외충격파치료, 비급여 주사 등)은 별도의 한도와 횟수 제한이 적용됩니다.
         </p>
 
         <h2>실제 예시: 30만 원 일반 비급여 통원 진료의 회당 한도 적용 전후</h2>
@@ -194,14 +194,14 @@ export default function HealthPage() {
         <h2>의료비 절약 팁</h2>
         <p>
           실손보험을 효율적으로 활용하려면 우선 <strong>비급여 항목 발생 전 사전 확인</strong>이
-          중요합니다. 도수치료, 체외충격파, 비급여 주사 등은 본인부담률이 높고 차등제 영향도 받기
+          중요합니다. 체외충격파치료, 비급여 주사 등은 본인부담률이 높고 차등제 영향도 받기
           때문입니다. 또한 1년 동안 누적 의료비가 일정 수준을 넘으면 본인부담상한제(국민건강보험)에
           의해 환급받을 수 있는 금액이 있는지 확인해보는 것도 좋습니다.
         </p>
         <p>
           마지막으로, 실손보험을 두 개 이상 가입했다고 해서 두 배로 받는 것이 아니라{" "}
           <strong>비례보상</strong> 원칙에 따라 한 번만 보장됩니다. 따라서 중복 가입은 피하는 것이
-          좋고, 본인의 의료 이용 패턴에 맞춰 1세대→4세대로 전환할지 여부도 주기적으로 점검하시기
+          좋고, 본인의 의료 이용 패턴에 맞춰 기존 계약을 현재 판매 중인 5세대로 전환할지 여부도 주기적으로 점검하시기
           바랍니다.
         </p>
       </section>

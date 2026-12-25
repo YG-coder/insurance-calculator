@@ -15,7 +15,9 @@ const OFFICIAL_HOSTS = [
   "direct.hi.co.kr", "direct.samsungfire.com", "www.axa.co.kr", "www.directdb.co.kr",
 ];
 // 보험연구원에 공개된 금감원 원문과 보험사 판매 자료는 직접 확인한 PDF 주소만 허용한다.
+// 보건복지부는 도수치료 관리급여 보도자료(2026-12-25 원문·별첨 Q&A 확인) 한 건만 허용한다.
 const VERIFIED_DOCUMENT_URLS = new Set([
+  "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491109",
   "https://kiri.or.kr/PDF/weeklytrend/20230424/trend20230424_2.pdf",
   "https://www.samsungfire.com/publication/pdf/96156_0_20161101_file1.pdf",
   "https://www.samsungfire.com/publication/pdf/96218_0_20170401_file1.pdf",

@@ -27,7 +27,7 @@ export default function Health5thPage() {
     <article className="container-base py-10">
       <header className="mb-8">
         <span className="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold mb-3">
-          참고용 · 5세대 (2026년 기준)
+          참고용 · 5세대 표준약관 기준
         </span>
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900">
           5세대 실손보험 자기부담금 계산기

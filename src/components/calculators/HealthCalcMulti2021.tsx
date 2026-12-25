@@ -477,7 +477,7 @@ export default function HealthCalcMulti2021() {
         </label>}
       </div>
 
-      {rider === "manual_therapy" && <div className="mt-4"><NoticeBox variant="info">도수치료·체외충격파치료·증식치료는 각 치료횟수를 합산해 <b>최초 {GEN2021.rider.mskApproval.initialApproved}회</b>를 보장하고, 이후에는 증상의 개선·병변 호전 등이 확인된 경우에 한하여 <b>{GEN2021.rider.mskApproval.step}회 단위</b>로 연간 {GEN2021.rider.manual_therapy.annualVisits}회까지 보상합니다(실손의료보험 특별약관 제3조 (3)3대비급여 제1항 &lt;표1&gt; 주)). 이 계산기는 증상 개선 여부를 판정하지 않습니다.</NoticeBox></div>}
+      {rider === "manual_therapy" && <div className="mt-4"><NoticeBox variant="info">도수치료·체외충격파치료·증식치료는 각 치료횟수를 합산해 <b>최초 {GEN2021.rider.mskApproval.initialApproved}회</b>를 보장하고, 이후에는 증상의 개선·병변 호전 등이 확인된 경우에 한하여 <b>{GEN2021.rider.mskApproval.step}회 단위</b>로 연간 {GEN2021.rider.manual_therapy.annualVisits}회까지 보상합니다(실손의료보험 특별약관 제3조 (3)3대비급여 제1항 &lt;표1&gt; 주)). 이 계산기는 증상 개선 여부를 판정하지 않습니다. 건강보험 관리급여로 받은 도수치료는 이 특약이 아니라 <b>급여</b>를 고르세요.</NoticeBox></div>}
       {rider === "mri" && <div className="mt-4"><NoticeBox variant="info">비급여 MRI·MRA는 약관상 <b>금액 한도만</b> 있고 연간 횟수 한도가 없습니다. 그래서 이미 받은 횟수를 묻지 않습니다.</NoticeBox></div>}
 
       {coverage === "benefit" && basic.fields}

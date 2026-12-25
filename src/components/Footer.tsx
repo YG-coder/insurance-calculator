@@ -54,9 +54,9 @@ export default function Footer() {
           <p>
             본 사이트의 모든 계산 결과는{" "}
             <strong className="text-slate-200">참고용</strong>이며, 실제 보험료 및
-            보험금은 보험사·상품·약관에 따라 달라질 수 있습니다. 2026년 기준.
+            보험금은 보험사·상품·약관에 따라 달라질 수 있습니다.
           </p>
-          <p className="mt-2">© 2026 {SITE.name}. All rights reserved.</p>
+          <p className="mt-2">© {SITE.name}. All rights reserved.</p>
         </div>
       </div>
     </footer>
